@@ -1,0 +1,6 @@
+/storage/sessions/*
+/storage/photos/*
+/storage/rate-*
+/config/local.php
+.env
+*.log
